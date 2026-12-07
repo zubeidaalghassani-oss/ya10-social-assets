@@ -1,0 +1,1 @@
+# ya10-social-assets
